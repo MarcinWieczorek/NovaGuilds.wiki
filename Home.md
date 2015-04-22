@@ -1,3 +1,3 @@
 Welcome to the NovaGuilds wiki!
 
-NovaGuilds API
+[NovaGuilds API](https://github.com/MarcinWieczorek/NovaGuilds/wiki/API)
