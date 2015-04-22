@@ -1,0 +1,19 @@
+NovaGuilds API
+
+To use our API you have to import NovaGuilds.jar to your project.
+For Eclipse: Add External Libraries
+For Intellij: Project Structure -> Libraries
+
+You will also need to add dependency for NovaGuilds in your plugin.yml
+depend: [NovaGuilds]
+
+Getting NovaGuilds instance:
+{{{public NovaGuilds getNovaGuilds() {}}}
+{{{		Plugin plugin = getServer().getPluginManager().getPlugin("NovaGuilds");}}}
+
+{{{		if (plugin == null || !(plugin instanceof NovaGuilds)) {}}}
+{{{			return null;}}}
+{{{		}}}}
+
+{{{		return (NovaGuilds) plugin;}}}
+{{{}}}}
