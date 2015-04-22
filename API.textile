@@ -5,9 +5,9 @@ For Eclipse: Add External Libraries<br/>
 For Intellij: Project Structure -> Libraries<br/>
 
 You will also need to add dependency for NovaGuilds in your plugin.yml<br/>
-depend: [NovaGuilds]<br/>
+<code>depend: [NovaGuilds]<code/>
 
-<h3>Getting NovaGuilds instance:</h3>
+<h3>Getting a NovaGuilds instance:</h3>
 
 <pre><code>public NovaGuilds getNovaGuilds() {
 	Plugin plugin = getServer().getPluginManager().getPlugin("NovaGuilds");
