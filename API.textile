@@ -1,12 +1,13 @@
-NovaGuilds API
+<h1>NovaGuilds API</h1>
 
-To use our API you have to import NovaGuilds.jar to your project.
-For Eclipse: Add External Libraries
-For Intellij: Project Structure -> Libraries
+To use our API you have to import NovaGuilds.jar to your project.<br/>
+For Eclipse: Add External Libraries<br/>
+For Intellij: Project Structure -> Libraries<br/>
 
-You will also need to add dependency for NovaGuilds in your plugin.yml
-depend: [NovaGuilds]
-Getting NovaGuilds instance:
+You will also need to add dependency for NovaGuilds in your plugin.yml<br/>
+depend: [NovaGuilds]<br/>
+
+<h3>Getting NovaGuilds instance:</h3>
 
 <pre><code>public NovaGuilds getNovaGuilds() {
 	Plugin plugin = getServer().getPluginManager().getPlugin("NovaGuilds");
@@ -16,5 +17,10 @@ Getting NovaGuilds instance:
 	}
 
 	return (NovaGuilds) plugin;
-}
-</code></pre>
+}</code></pre>
+
+<h3>Checking if player can build</h3>
+You can check if a player can build at specified location. This checks his guild and bypass mode.
+<pre><code>NovaGuilds novaGuilds = getNovaGuilds();
+
+boolean canbuild = novaGuilds.getRegionManager().canBuild(Player, Location);</code></pre>
