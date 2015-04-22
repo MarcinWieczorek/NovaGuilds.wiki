@@ -6,14 +6,15 @@ For Intellij: Project Structure -> Libraries
 
 You will also need to add dependency for NovaGuilds in your plugin.yml
 depend: [NovaGuilds]
-
 Getting NovaGuilds instance:
-{{{public NovaGuilds getNovaGuilds() {}}}
-{{{		Plugin plugin = getServer().getPluginManager().getPlugin("NovaGuilds");}}}
 
-{{{		if (plugin == null || !(plugin instanceof NovaGuilds)) {}}}
-{{{			return null;}}}
-{{{		}}}}
+<pre><code>public NovaGuilds getNovaGuilds() {
+	Plugin plugin = getServer().getPluginManager().getPlugin("NovaGuilds");
 
-{{{		return (NovaGuilds) plugin;}}}
-{{{}}}}
+	if (plugin == null || !(plugin instanceof NovaGuilds)) {
+		return null;
+	}
+
+	return (NovaGuilds) plugin;
+}
+</code></pre>
