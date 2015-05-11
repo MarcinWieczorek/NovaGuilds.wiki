@@ -1,6 +1,6 @@
 Having trouble configuring NovaGuilds?
 
-First run!
+First run!<br/>
 The plugin will disable itself, because it uses MySQL by default. Check your plugins/ directory, find NovaGuilds and edit config.yml. Toggle database type to SQLite if you don't want to use MySQL.
 
 Groups:
