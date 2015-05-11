@@ -14,7 +14,7 @@ items - Items required to create a guild<br/>
  For example 'Diamond 5' will make the player pay five diamonds to create a guild.<br/>
 <br/>
 <br/>
-<code><pre>default: #this is default
+<pre><code>default: #this is default
     money: 0
     items:
      - dirt 1
