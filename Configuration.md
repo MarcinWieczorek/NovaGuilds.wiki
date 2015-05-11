@@ -14,12 +14,11 @@ items - Items required to create a guild
  For example 'Diamond 5' will make the player pay five diamonds to create a guild.
 
 
-`
-   default: #this is default
-    money: 0
-    items:
-     - dirt 1
-   vip: #novaguilds.group.vip
-    money: 0
-    items:
-     - cobblestone 5`
+`default: #this is default`
+`    money: 0`
+`    items:`
+`     - dirt 1`
+`   vip: #novaguilds.group.vip`
+`    money: 0`
+`    items:`
+`     - cobblestone 5`
