@@ -11,7 +11,9 @@ money - Money required to create a guild (Uses Vault, supports every Economy plu
 items - Items required to create a guild
  format:
  ITEMNAME AMOUNT
- For example 'Diamond 5' will make the player pay five diamonds to create a guild
+ For example 'Diamond 5' will make the player pay five diamonds to create a guild.
+
+
 `
    default: #this is default
     money: 0
