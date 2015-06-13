@@ -42,6 +42,7 @@ Just a list of all items required to create a guild. Remember not to use tabs!
 
 <h3>Custom groups</h3>
 All you have to do is copy one group, paste it and change it's name. For example copy group default, rename 'default' to 'supervip'. Then change the values.
+Permission node for custom group is: novaguilds.group.NAME, where NAME is whatever you want it to be. You don't have to give players permission to use default group, its default, lol.
 
 <h3>Admin group</h3>
 To disable all prices, tpdelay, items give the player permission: <i>novaguilds.group.admin</i>
