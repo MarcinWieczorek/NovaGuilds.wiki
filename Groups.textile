@@ -1,8 +1,7 @@
 One of Novaguilds' features is that you can set up your own groups and give players permissions to them.
 
 So default one looks like this:
-<pre><code>
-   default:
+<pre><code>   default:
     tpdelay: 5
     effectprice: 100
     money: 0
@@ -20,18 +19,21 @@ So default one looks like this:
 </code></pre>
 
 Now I'm gonna tell you about what does what.
-tpdelay - Time in seconds player has to wait before a teleport (basic stuff)
-effectprice - Price of /g effect. That takes money from guild's bank (price applies only for leader because he's the one who can buy the effect)
-money - Amount of money a guild gets when it's created
+
+<b>tpdelay</b> - Time in seconds player has to wait before a teleport (basic stuff)
+
+<b>effectprice</b> - Price of /g effect. That takes money from guild's bank (price applies only for leader because he's the one who can buy the effect)
+
+<b>money</b> - Amount of money a guild gets when it's created
 
 <h3>Region</h3>
-autoregionsize - radius of square region that is being created with the guild (lel, the radius of a square, but it's minecraft). It's X blocks in each direction from the player. Value 5 means 10x10 region. Set 0 to disable
+<b>autoregionsize</b> - radius of square region that is being created with the guild (lel, the radius of a square, but it's minecraft). It's X blocks in each direction from the player. Value 5 means 10x10 region. Set 0 to disable
 
-create - money you need to create a region. This adds to the price of all counted blocks (look below)
+<b>create</b> - money you need to create a region. This adds to the price of all counted blocks (look below)
 
-ppb - PricePerBlock. Surface of the region (2D) times ppb
+<b>ppb</b> - PricePerBlock. Surface of the region (2D) times ppb
 
-items:
+<h3>Items</h3>
 Just a list of all items required to create a guild. Remember not to use tabs!
 - ITEM AMOUNT
 - DIRT 1 (1 dirt)
@@ -40,3 +42,7 @@ Just a list of all items required to create a guild. Remember not to use tabs!
 
 <h3>Custom groups</h3>
 All you have to do is copy one group, paste it and change it's name. For example copy group default, rename 'default' to 'supervip'. Then change the values.
+
+<h3>Admin group</h3>
+To disable all prices, tpdelay, items give the player permission: <i>novaguilds.group.admin</i>
+To change automatic region's size for staff, look for <i>adminautosize</i> further in config.
