@@ -37,7 +37,7 @@ Now I'm gonna tell you about what does what.
 Just a list of all items required to create a guild. Remember not to use tabs!
 - ITEM AMOUNT
 - DIRT 1 (1 dirt)
-- DIRT:14 1 (1 red wool)
+- WOOL:14 1 (1 red wool)
 - 1 1 (1 stone)
 
 <h3>Custom groups</h3>
