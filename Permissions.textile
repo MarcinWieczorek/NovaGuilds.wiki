@@ -1,4 +1,6 @@
 novaguilds.region.create		Create a region
+***
+
 novaguilds.region.resize		Resize regions
 novaguilds.region.delete		Delete region
 novaguilds.guild.access 		Access to /g
