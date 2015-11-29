@@ -1,5 +1,11 @@
 # Having trouble configuring NovaGuilds?
 
+If don't know what something like: `lang.name` is, I meant this:
+```YAML
+lang:
+ name:
+```
+
 ### First run!
 The plugin will turn itself to FLAT storage (based on files), because it uses MySQL by default. Check your plugins/ directory, find NovaGuilds and edit config.yml. Toggle database type to SQLite if you don't want to use MySQL.
 
@@ -26,3 +32,14 @@ mysql:
 Choose one of available translations listed in config and type it's name in `lang.name`, or [create a custom one](https://github.com/MarcinWieczorek/NovaGuilds/wiki/Custom-translations).
 All official translations can be automatically switched on when detected in Essentials' config. 
 
+### Groups
+This topic has it's own page: https://github.com/MarcinWieczorek/NovaGuilds/wiki/Groups
+
+### Blocked commands
+Add your blocked commands to `region.blockedcmds`. Every entry has to start with `-`.<br/>
+Change it to `blockedcmds: []` to disable.
+
+### Interaction
+`denyinteract` block right clicking chosen types of blocks
+`denymobdamage` block hitting mobs
+`denyriding` deny rightclicking (riding) mobs (using shears on sheep is disabled by default)
