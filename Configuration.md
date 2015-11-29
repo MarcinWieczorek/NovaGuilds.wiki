@@ -1,6 +1,6 @@
 # Having trouble configuring NovaGuilds?
 
-If don't know what something like: `lang.name` is, I meant this:
+If you don't know what something like: `lang.name` is:
 ```YAML
 lang:
  name:
@@ -40,6 +40,6 @@ Add your blocked commands to `region.blockedcmds`. Every entry has to start with
 Change it to `blockedcmds: []` to disable.
 
 ### Interaction
-`denyinteract` block right clicking chosen types of blocks
-`denymobdamage` block hitting mobs
-`denyriding` deny rightclicking (riding) mobs (using shears on sheep is disabled by default)
+`denyinteract` block right clicking chosen types of blocks<br/>
+`denymobdamage` block hitting mobs<br/>
+`denyriding` deny rightclicking (riding) mobs (using shears on sheep is disabled by default)<br/>
