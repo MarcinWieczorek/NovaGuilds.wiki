@@ -17,6 +17,7 @@ default:
     money: 0
     items:
      - dirt 1
+    schematic: ""
    buylife:
     money: 10
     items:
@@ -50,6 +51,10 @@ Every list items starts with `-`. Empty list is `list: []`
 - WOOL:14 1 (1 red wool)
 - 1 1 (1 stone)
 
+### Schematic
+Set the name of a schematic (`create.schematic:`) to paste it where the player stands when creating a guild.<br/>
+Those are fully compatible with WorldEdit, so you can just use `//schem save schematic <name>`
+Schematic location is: `plugins/NovaGuilds/schematic`</br>
 
 ### Custom groups
 All you have to do is copy one group, paste it and change it's name. For example copy group default, rename 'default' to 'supervip'. Then change the values.
@@ -57,4 +62,4 @@ Permission node for custom group is: `novaguilds.group.NAME`, where `NAME` is wh
 
 ### Admin group
 To disable all prices, tpdelay, items give the player permission: `novaguilds.group.admin`
-To change automatic region's size for staff, look for `adminautosize` further in config.
+Configurable nodes are also listed in default config.
