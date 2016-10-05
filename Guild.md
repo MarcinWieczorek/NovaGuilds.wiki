@@ -2,7 +2,8 @@ Here I will explain guild configuration of NovaGuilds plugin.<br/>
 Please find `guild:` section in `config.yml`.
 
 ### Disabled worlds
-You can disable creating guilds in any worlds you need. I assume you know YAML syntax.
+You can disable creating guilds in any worlds you need. I assume you know YAML syntax.<br/>
+You can use UUIDs instead of world names.
 ```yaml
 disabledworlds:
  - world_nether
@@ -11,13 +12,25 @@ disabledworlds:
 
 ### Create protection
 A guild after being created cannot be raided for some time.<br/>
-`createprotection: 24h`
+```yaml
+createprotection: 24h
+```
 
 ### Start amounts
-Points: `start.points: 1000`<br/>
-Money: `start.money: 0`<br/>
-Lives: `start.lives: 2`<br/>
-Slots are described below.
+You may set starting amounts of points and money here.
+```yaml
+start:
+ points: 1000
+ money: 0
+```
+
+### Lives
+A live is being lost when a guild loses a raid. Players can buy extra ones.
+```yaml
+lives:
+ start: 2
+ max: 3
+```
 
 ### Slots
 Every guild has 10 slots by default, so only 10 players can join the guild (9 + leader).<br/>
@@ -29,11 +42,11 @@ slots:
  max: 50
 ```
 
-### Distance from spawn (`stringcheck:`)
+### Distance from spawn
 Minimal distance from spawn is the amount of blocks measured without height differences.<br/>
 `fromspawn: 100`
 
-### Allowed names
+### Allowed names (`stringcheck:`)
 You can disable name checking with `enabled`.<br/>
 You can use regular expressions or just a list of allowed characters.
 ```yaml
@@ -43,8 +56,15 @@ regexpattern: "[A-Za-z0-9&]*"
 ```
 
 ### Tag and name settings (`settings:`)
-Colored tags can be set with `tag.color`
 I think I don't have to explain min and max lengths.
+```yaml
+  tag:
+   min: 2
+   max: 6
+  name:
+   min: 4
+   max: 10
+```
 
 ### Points
 Guilds gain and lose points for PVP.
