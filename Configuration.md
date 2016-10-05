@@ -43,3 +43,9 @@ Change it to `blockedcmds: []` to disable.
 `denyinteract` block right clicking chosen types of blocks<br/>
 `denymobdamage` block hitting mobs<br/>
 `denyriding` deny rightclicking (riding) mobs (using shears on sheep is disabled by default)<br/>
+
+### Mod Support
+Entries described above allow you to add mod specific Entities and blocks to the plugin.
+WorldEdit provides command `/info` which you can use to check block type. You can now add blocks to `denyinteract` to protect them on regions.<br/>
+Custom entities can be protected with `packets.advancedentityuse`, it's not always necessary though. That option overrides default entity interact mechanism. Flan's mod tanks, stationary guns and other entities might not work with `packets.advancedentityuse` disabled. Obviously `packets.enabled` must be true too.
+All you have to do is add entity name to `denymobdamage` and/or `denyriding`
