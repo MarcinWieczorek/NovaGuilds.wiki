@@ -1,3 +1,5 @@
 Welcome to the NovaGuilds wiki!
 
-[NovaGuilds API](https://github.com/MarcinWieczorek/NovaGuilds/wiki/API)
+To have any tutorial added please contact me:
+via email: marcin@marcin.co
+via XMPP: marcin@marcin.co
