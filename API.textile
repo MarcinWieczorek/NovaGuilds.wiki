@@ -19,6 +19,9 @@ You will also need to add dependency for NovaGuilds in your plugin.yml<br/>
 	return (NovaGuilds) plugin;
 }</code></pre>
 
+You can also use:
+<pre><code>NovaGuilds.getInstance()</code></pre>
+
 <h3>Checking if player can build</h3>
 You can check if a player can build at specified location. This checks his guild and bypass mode.
 <pre><code>NovaGuilds novaGuilds = getNovaGuilds();
