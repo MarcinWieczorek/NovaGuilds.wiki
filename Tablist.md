@@ -2,10 +2,10 @@ NovaGuilds allows you to customize the tablist on 1.8 and later verions.
 
 You can specify refresh time. Less than 10-20 seconds is not recommended, but it will work without lags (might cause slightly higher CPU usage). The tablist is asynchronous.
 
-###Texture###
+### Texture ###
 On online-mode servers players' heads are being displayed in the tablist. By filling `texture` with someone's nickname you can define what head to use.
 
-###Here is the list of available variables:###
+### Here is the list of available variables: ###
 * SERVER_ONLINE
 * SERVER_ONLINE_ALL
 * SERVER_MAX
@@ -41,7 +41,7 @@ On online-mode servers players' heads are being displayed in the tablist. By fil
 * GUILD_HOME
 * GUILD_OPENINVITATION
 
-###Special variables###
+### Special variables ###
 * PLAYER_TOP_PLAYER_POINTS_N`(number here)`
 * PLAYER_TOP_PLAYER_KDR_N`(number here)`
 * GUILD_TOP_N`(number here)`
