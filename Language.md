@@ -30,3 +30,13 @@ public enum Lang {
 	ZH_CN(Charset.forName("GBK")),
 ```
 The syntax is quite simple. Replace the `-` with `_`. Leave the charset empty if your translation uses `UTF-8`
+
+## Language features not included in default message files:
+### Points gain on death
+`PLAYER_POINTS` variable can be used for displaying points gain on kill.
+
+Message's name in the file is `broadcast.pvp.killed`
+
+![image](http://i.marcin.co/2017-06-21-223411_544x20_scrot.png)
+
+Example: `Player {TAG1}&c{PLAYER1} &4(-{PLAYER_POINTS}&4)&6 was slain by {TAG2}&c{PLAYER2} &4({PLAYER_POINTS}&4)&6`
